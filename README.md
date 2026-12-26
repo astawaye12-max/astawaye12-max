@@ -6,7 +6,11 @@ I like working on the step between spotting a problem and getting it to the pers
 
 I'm looking for a **Summer 2027 internship** in AI consulting, cloud engineering or systems integration. [Connect with me on LinkedIn](https://www.linkedin.com/in/astawaye-seyoum/)
 
-## Explore my work
+## Public code
+
+### [Sports Daily](https://github.com/astawaye12-max/256-group-project) · JavaScript, React, Bootstrap
+
+For this Penn State team project, I worked on subscriber management and the article catalog. My [subscriber form refactor](https://github.com/Chizzlewub/256-group-project/commit/ab8cd9731be68f89298f162d1e9ea6f38d445294) shows how I handled edits to existing records. The [demo guide](https://github.com/astawaye12-max/256-group-project#run-the-browser-demo) walks through the team’s React implementation.
 
 ### [AI agents for public health](https://github.com/astawaye12-max/agentic-ai-workshop-series)
 
@@ -17,6 +21,8 @@ These three MAJUS NEST workshop notebooks explore how to give an AI agent useful
 | [Outbreak triage](https://github.com/astawaye12-max/agentic-ai-workshop-series/blob/main/Agentic_AI_101_Outbreak_Triage_Agent%20%281%29.ipynb) | When should an agent check a claim against a live source? |
 | [Policy retrieval](https://github.com/astawaye12-max/agentic-ai-workshop-series/blob/main/Agentic_AI_102_RAG_Policy_Agent%20%281%29.ipynb) | How can an assistant ground an answer in a policy clause and decline unrelated questions? |
 | [Advisory drafting](https://github.com/astawaye12-max/agentic-ai-workshop-series/blob/main/Agentic_AI_103_MultiAgent_HITL%20%281%29.ipynb) | Where should a research, writing and review workflow pause for human approval? |
+
+## Cloud applications
 
 ### Airbnb Trip Cost Estimator
 
