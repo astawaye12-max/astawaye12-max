@@ -24,7 +24,7 @@ These three MAJUS NEST workshop notebooks explore how to give an AI agent useful
 
 ## Cloud applications
 
-### Airbnb Trip Cost Estimator
+### [Airbnb Trip Cost Estimator](https://github.com/astawaye12-max/airbnb-trip-cost-estimator) · AWS case study
 
 Our Penn State team deployed a three-tier budgeting app across three AWS EC2 instances. Travelers can compare six expense categories in four currencies and see their share of the total.
 
@@ -33,3 +33,12 @@ I managed the MongoDB layer, enabled authentication and limited database access 
 ### Real-Time Speech Translator
 
 I built a Node.js app that transcribes speech with Amazon Transcribe, translates the text with Amazon Translate and reads it aloud with Amazon Polly.
+
+## Data and automation
+
+| Project | What I worked on |
+| --- | --- |
+| MAJUS Consulting reporting workflows | Cleaned data in Power Query, built a Power BI dashboard for request trends and deployed six Power Automate workflows using DAX queries for reporting and Trello alerts. |
+| AI Internship Finder | Interviewed three users, designed a prototype that separates required and preferred qualifications, and explored how Adzuna and JSearch compare as job sources. The prototype and scripts are private. |
+| NBA game simulation | Used a Python simulation pilot to explore how player and team statistics translate into game outcomes. The retrospective evaluation held out seven games between Denver and Oklahoma City, so the results are specific to one matchup. |
+| Sports data connector | Configured a private, read-only Model Context Protocol (MCP) integration with The Odds API to compare market data across providers and track update times and API usage. |
