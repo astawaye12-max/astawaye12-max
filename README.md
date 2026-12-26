@@ -39,6 +39,6 @@ I built a Node.js app that transcribes speech with Amazon Transcribe, translates
 | Project | What I worked on |
 | --- | --- |
 | MAJUS Consulting reporting workflows | Cleaned data in Power Query, built a Power BI dashboard for request trends and deployed six Power Automate workflows using DAX queries for reporting and Trello alerts. |
-| AI Internship Finder | Interviewed three users, designed a prototype that separates required and preferred qualifications, and explored how Adzuna and JSearch compare as job sources. The prototype and scripts are private. |
+| [AI Internship Finder](https://github.com/astawaye12-max/AI-Internship-Finder) | Interviewed three users, designed a prototype that separates required and preferred qualifications, and explored how Adzuna and JSearch compare as job sources. [View the prototype source](https://github.com/astawaye12-max/AI-Internship-Finder/blob/spec/internship-finder/Crestfield_AI_Internship_Adviser_Prototype.html) and [comparison scripts](https://github.com/astawaye12-max/AI-Internship-Finder/tree/spec/internship-finder/phase0). |
 | NBA game simulation | Used a Python simulation pilot to explore how player and team statistics translate into game outcomes. The retrospective evaluation held out seven games between Denver and Oklahoma City, so the results are specific to one matchup. |
 | Sports data connector | Configured a private, read-only Model Context Protocol (MCP) integration with The Odds API to compare market data across providers and track update times and API usage. |
