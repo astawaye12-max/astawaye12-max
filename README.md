@@ -1,16 +1,29 @@
-## Hi there 👋
+# Astawaye Seyoum
 
-<!--
-**astawaye12-max/astawaye12-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Enterprise Technology Integration at Penn State · Class of 2028 · AWS Certified Cloud Practitioner**
 
-Here are some ideas to get you started:
+I like working on the step between spotting a problem and getting it to the person who can act on it. At MAJUS Consulting, I built a Power BI dashboard to track requests and deployed six Power Automate workflows for reporting and alerts.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm looking for a **Summer 2027 internship** in AI consulting, cloud engineering or systems integration. [Connect with me on LinkedIn](https://www.linkedin.com/in/astawaye-seyoum/)
+
+## Explore my work
+
+### [AI agents for public health](https://github.com/astawaye12-max/agentic-ai-workshop-series)
+
+These three MAJUS NEST workshop notebooks explore how to give an AI agent useful tools while keeping people in charge of consequential decisions.
+
+| Notebook | Design question |
+| --- | --- |
+| [Outbreak triage](https://github.com/astawaye12-max/agentic-ai-workshop-series/blob/main/Agentic_AI_101_Outbreak_Triage_Agent%20%281%29.ipynb) | When should an agent check a claim against a live source? |
+| [Policy retrieval](https://github.com/astawaye12-max/agentic-ai-workshop-series/blob/main/Agentic_AI_102_RAG_Policy_Agent%20%281%29.ipynb) | How can an assistant ground an answer in a policy clause and decline unrelated questions? |
+| [Advisory drafting](https://github.com/astawaye12-max/agentic-ai-workshop-series/blob/main/Agentic_AI_103_MultiAgent_HITL%20%281%29.ipynb) | Where should a research, writing and review workflow pause for human approval? |
+
+### Airbnb Trip Cost Estimator
+
+Our Penn State team deployed a three-tier budgeting app across three AWS EC2 instances. Travelers can compare six expense categories in four currencies and see their share of the total.
+
+I managed the MongoDB layer, enabled authentication and limited database access to the application server. I also worked on interactive results in React and configured HTTPS with a self-signed certificate for the class deployment.
+
+### Real-Time Speech Translator
+
+I built a Node.js app that transcribes speech with Amazon Transcribe, translates the text with Amazon Translate and reads it aloud with Amazon Polly.
